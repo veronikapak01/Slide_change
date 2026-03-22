@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Подключение иконок Font Awesome -->
+    <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <!-- Подключение основных стилей -->
+    <link rel="stylesheet" href="style.css" />
+    <title>Слайдер</title>
+</head>
+<body>
+<div class="main-container">
+    <!-- Заголовок галереи -->
+    <h1 class="slider-title">Галерея</h1>
+
+    <div class="slider-container">
+        <!-- Статические слайды -->
+
+        <!-- ПЕРВАЯ КАРТИНКА -->
+        <div class="slide active" style="background-image: url('https://avatars.mds.yandex.net/i?id=dda4b99d4d7daa99614217a8e79db378_l-3533663-images-thumbs&n=13')"></div>
+
+        <!-- ВТОРАЯ КАРТИНКА -->
+        <div class="slide" style="background-image: url('https://img.goodfon.ru/wallpaper/nbig/d/1c/smailiki-zheltye-shary-ulybki.webp')"></div>
+
+        <!-- ТРЕТЬЯ КАРТИНКА -->
+        <div class="slide" style="background-image: url('https://privetpeople.ru/_pu/2/76049780.jpg')"></div>
+
+        <!-- ЧЕТВЁРТАЯ КАРТИНКА -->
+        <div class="slide" style="background-image: url('https://i.artfile.ru/1920x1192_1149309_[www.ArtFile.ru].jpg')"></div>
+
+        <!-- ПЯТАЯ КАРТИНКА -->
+        <div class="slide" style="background-image: url('https://avatars.mds.yandex.net/i?id=92efccdcd3bc43b6ccac7cacbfc567e1_l-4238413-images-thumbs&n=13')"></div>
+
+        <!-- Кнопка навигации влево -->
+        <button title="Кнопка влево" class="arrow left-arrow" id="left">
+            <i class="fas fa-arrow-left"></i>
+        </button>
+
+        <!-- Кнопка навигации вправо -->
+        <button title="Кнопка вправо" class="arrow right-arrow" id="right">
+            <i class="fas fa-arrow-right"></i>
+        </button>
+
+    </div>
+</div>
+
+<!-- Подключение основного скрипта -->
+<script src="script.js"></script>
+</body>
+</html>
